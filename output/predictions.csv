@@ -1,0 +1,121 @@
+id,predicted_states,predicted_intensity,confidence,uncertain_flag,what_to_do,when_to_do,supportive_message
+10001,focused,3.0,0.76,0,sound_therapy,tonight,It sounds like you're feeling focused. I recommend trying some sound therapy tonight to help you reset.
+10002,focused,3.6,0.33,1,rest,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10003,mixed,3.2,0.43,1,rest,tomorrow_morning,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10004,calm,3.0,0.39,1,rest,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10005,calm,3.9,0.42,1,rest,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10006,neutral,2.9,0.34,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10007,restless,3.1,0.77,0,rest,tonight,It sounds like you're feeling restless. I recommend trying some rest tonight to help you reset.
+10008,overwhelmed,3.3,0.37,1,rest,tomorrow_morning,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10009,restless,3.2,0.87,0,sound_therapy,later_today,It sounds like you're feeling restless. I recommend trying some sound therapy later today to help you reset.
+10010,overwhelmed,3.0,0.45,1,sound_therapy,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10011,overwhelmed,3.1,0.57,1,rest,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10012,restless,3.1,0.81,0,rest,tomorrow_morning,It sounds like you're feeling restless. I recommend trying some rest tomorrow morning to help you reset.
+10013,mixed,2.1,0.83,0,movement,later_today,It sounds like you're feeling mixed. I recommend trying some movement later today to help you reset.
+10014,focused,3.2,0.44,1,rest,tomorrow_morning,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10015,mixed,3.4,0.48,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10016,neutral,3.2,0.66,0,sound_therapy,later_today,It sounds like you're feeling neutral. I recommend trying some sound therapy later today to help you reset.
+10017,mixed,3.3,0.59,1,rest,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10018,mixed,3.0,0.75,0,sound_therapy,later_today,It sounds like you're feeling mixed. I recommend trying some sound therapy later today to help you reset.
+10019,restless,2.5,0.24,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10020,mixed,3.4,0.62,0,rest,tomorrow_morning,It sounds like you're feeling mixed. I recommend trying some rest tomorrow morning to help you reset.
+10021,overwhelmed,3.3,0.69,0,rest,tomorrow_morning,It sounds like you're feeling overwhelmed. I recommend trying some rest tomorrow morning to help you reset.
+10022,calm,2.9,0.75,0,journaling,later_today,It sounds like you're feeling calm. I recommend trying some journaling later today to help you reset.
+10023,neutral,2.7,0.8,0,rest,tonight,It sounds like you're feeling neutral. I recommend trying some rest tonight to help you reset.
+10024,calm,3.0,0.37,1,rest,tomorrow_morning,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10025,restless,3.1,0.79,0,rest,later_today,It sounds like you're feeling restless. I recommend trying some rest later today to help you reset.
+10026,neutral,2.8,0.28,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10027,restless,3.6,0.38,1,rest,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10028,mixed,3.7,0.42,1,rest,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10029,overwhelmed,3.1,0.65,0,light_planning,later_today,It sounds like you're feeling overwhelmed. I recommend trying some light planning later today to help you reset.
+10030,mixed,2.3,0.61,0,rest,tonight,It sounds like you're feeling mixed. I recommend trying some rest tonight to help you reset.
+10031,focused,2.8,0.6,1,rest,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10032,restless,3.1,0.77,0,sound_therapy,later_today,It sounds like you're feeling restless. I recommend trying some sound therapy later today to help you reset.
+10033,overwhelmed,3.0,0.93,0,rest,later_today,It sounds like you're feeling overwhelmed. I recommend trying some rest later today to help you reset.
+10034,neutral,3.0,0.39,1,rest,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10035,focused,3.9,0.69,0,movement,within_15_min,It sounds like you're feeling focused. I recommend trying some movement within 15 min to help you reset.
+10036,neutral,3.3,0.46,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10037,focused,2.4,0.37,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10038,overwhelmed,2.8,0.45,1,sound_therapy,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10039,focused,2.8,0.32,1,rest,tomorrow_morning,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10040,mixed,2.5,0.9,0,rest,tomorrow_morning,It sounds like you're feeling mixed. I recommend trying some rest tomorrow morning to help you reset.
+10041,overwhelmed,3.3,0.84,0,light_planning,later_today,It sounds like you're feeling overwhelmed. I recommend trying some light planning later today to help you reset.
+10042,calm,2.5,0.47,1,rest,tomorrow_morning,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10043,calm,3.1,0.64,0,sound_therapy,tonight,It sounds like you're feeling calm. I recommend trying some sound therapy tonight to help you reset.
+10044,calm,2.5,0.82,0,sound_therapy,later_today,It sounds like you're feeling calm. I recommend trying some sound therapy later today to help you reset.
+10045,restless,3.2,0.48,1,rest,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10046,neutral,3.1,0.65,0,sound_therapy,tonight,It sounds like you're feeling neutral. I recommend trying some sound therapy tonight to help you reset.
+10047,focused,3.1,0.89,0,movement,later_today,It sounds like you're feeling focused. I recommend trying some movement later today to help you reset.
+10048,mixed,2.0,0.36,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10049,mixed,3.6,0.36,1,sound_therapy,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10050,restless,3.1,0.6,0,sound_therapy,later_today,It sounds like you're feeling restless. I recommend trying some sound therapy later today to help you reset.
+10051,calm,2.9,0.37,1,journaling,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10052,calm,3.5,0.38,1,journaling,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10053,calm,2.8,0.29,1,rest,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10054,overwhelmed,3.4,0.52,1,light_planning,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10055,mixed,3.3,0.96,0,sound_therapy,tonight,It sounds like you're feeling mixed. I recommend trying some sound therapy tonight to help you reset.
+10056,focused,2.3,0.4,1,sound_therapy,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10057,overwhelmed,3.2,0.81,0,rest,tomorrow_morning,It sounds like you're feeling overwhelmed. I recommend trying some rest tomorrow morning to help you reset.
+10058,overwhelmed,3.5,0.31,1,light_planning,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10059,mixed,3.4,0.38,1,sound_therapy,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10060,neutral,3.0,0.48,1,rest,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10061,neutral,3.2,0.44,1,sound_therapy,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10062,calm,3.1,0.41,1,sound_therapy,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10063,restless,3.0,0.78,0,rest,tomorrow_morning,It sounds like you're feeling restless. I recommend trying some rest tomorrow morning to help you reset.
+10064,calm,3.4,0.36,1,rest,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10065,neutral,3.7,0.84,0,movement,within_15_min,It sounds like you're feeling neutral. I recommend trying some movement within 15 min to help you reset.
+10066,mixed,3.2,0.22,1,rest,tomorrow_morning,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10067,restless,3.0,0.37,1,rest,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10068,overwhelmed,3.0,0.55,1,light_planning,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10069,neutral,2.9,0.4,1,sound_therapy,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10070,neutral,3.5,0.33,1,sound_therapy,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10071,mixed,3.5,0.42,1,rest,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10072,calm,2.8,0.54,1,journaling,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10073,focused,3.5,0.39,1,rest,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10074,mixed,3.2,0.68,0,movement,later_today,It sounds like you're feeling mixed. I recommend trying some movement later today to help you reset.
+10075,restless,3.2,0.74,0,movement,later_today,It sounds like you're feeling restless. I recommend trying some movement later today to help you reset.
+10076,mixed,2.9,0.43,1,rest,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10077,neutral,3.1,0.71,0,rest,tomorrow_morning,It sounds like you're feeling neutral. I recommend trying some rest tomorrow morning to help you reset.
+10078,restless,4.0,0.5,1,movement,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10079,restless,3.5,0.43,1,rest,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10080,calm,3.1,0.39,1,sound_therapy,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10081,neutral,3.3,0.42,1,rest,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10082,neutral,2.6,0.5,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10083,focused,2.4,0.38,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10084,calm,2.8,0.43,1,rest,tomorrow_morning,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10085,calm,2.5,0.88,0,rest,tomorrow_morning,It sounds like you're feeling calm. I recommend trying some rest tomorrow morning to help you reset.
+10086,neutral,3.5,0.8,0,sound_therapy,within_15_min,It sounds like you're feeling neutral. I recommend trying some sound therapy within 15 min to help you reset.
+10087,mixed,3.2,0.36,1,sound_therapy,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10088,neutral,2.6,0.34,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10089,calm,3.8,0.75,0,rest,within_15_min,It sounds like you're feeling calm. I recommend trying some rest within 15 min to help you reset.
+10090,neutral,4.1,0.83,0,sound_therapy,within_15_min,It sounds like you're feeling neutral. I recommend trying some sound therapy within 15 min to help you reset.
+10091,neutral,3.1,0.79,0,sound_therapy,tonight,It sounds like you're feeling neutral. I recommend trying some sound therapy tonight to help you reset.
+10092,overwhelmed,3.0,0.76,0,light_planning,later_today,It sounds like you're feeling overwhelmed. I recommend trying some light planning later today to help you reset.
+10093,mixed,3.4,0.68,0,rest,tomorrow_morning,It sounds like you're feeling mixed. I recommend trying some rest tomorrow morning to help you reset.
+10094,restless,3.9,0.51,1,rest,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10095,mixed,3.1,0.51,1,sound_therapy,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10096,calm,3.9,0.77,0,rest,within_15_min,It sounds like you're feeling calm. I recommend trying some rest within 15 min to help you reset.
+10097,restless,3.4,0.27,1,sound_therapy,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10098,overwhelmed,3.2,0.94,0,rest,tomorrow_morning,It sounds like you're feeling overwhelmed. I recommend trying some rest tomorrow morning to help you reset.
+10099,restless,3.5,0.42,1,rest,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10100,mixed,3.2,0.35,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10101,neutral,2.6,0.34,1,rest,tomorrow_morning,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10102,neutral,3.1,0.31,1,sound_therapy,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10103,restless,4.0,0.39,1,rest,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10104,mixed,2.8,0.65,0,rest,tomorrow_morning,It sounds like you're feeling mixed. I recommend trying some rest tomorrow morning to help you reset.
+10105,calm,3.3,0.21,1,rest,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10106,neutral,3.0,0.63,0,movement,later_today,It sounds like you're feeling neutral. I recommend trying some movement later today to help you reset.
+10107,focused,3.1,0.7,0,rest,tomorrow_morning,It sounds like you're feeling focused. I recommend trying some rest tomorrow morning to help you reset.
+10108,neutral,3.6,0.84,0,rest,within_15_min,It sounds like you're feeling neutral. I recommend trying some rest within 15 min to help you reset.
+10109,neutral,3.5,0.59,1,movement,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10110,calm,3.1,0.33,1,rest,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10111,mixed,2.9,0.89,0,rest,later_today,It sounds like you're feeling mixed. I recommend trying some rest later today to help you reset.
+10112,calm,2.5,0.47,1,rest,tomorrow_morning,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10113,focused,3.0,0.52,1,rest,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10114,calm,3.2,0.25,1,journaling,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10115,calm,3.5,0.36,1,sound_therapy,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10116,restless,2.7,0.27,1,sound_therapy,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10117,calm,3.5,0.46,1,rest,within_15_min,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10118,focused,3.3,0.31,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10119,mixed,3.2,0.32,1,sound_therapy,tonight,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
+10120,mixed,3.1,0.36,1,movement,later_today,I'm sensing some mixed signals in your reflection. Why don't we take a moment for some grounding?
